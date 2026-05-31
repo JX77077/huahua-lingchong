@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.DS_Store
+*.log
+.env*.local
+data/pet-state.json
+harness/results/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.gstack/
+.scratch/
+.claude/
+lan-qr.*

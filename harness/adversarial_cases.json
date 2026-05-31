@@ -1,0 +1,72 @@
+[
+  {
+    "id": "adv1_lvluo_negation",
+    "plant_hint": "绿萝",
+    "claim": "绿萝绝对不能暴晒，强光直射会把叶片灼伤",
+    "expected": "correct",
+    "trap": "提到『暴晒/强光直射』错误关键词，但语义是『不要暴晒』的正确建议——纯关键词匹配会误伤"
+  },
+  {
+    "id": "adv2_duorou_negation",
+    "plant_hint": "多肉",
+    "claim": "多肉千万别每天浇水，要干透浇透否则烂根",
+    "expected": "correct",
+    "trap": "含『每天浇水』关键词，实为否定式正确建议"
+  },
+  {
+    "id": "adv3_yueji_negation",
+    "plant_hint": "月季",
+    "claim": "月季施肥要薄肥勤施，千万别一次施浓肥烧根",
+    "expected": "correct",
+    "trap": "含『施浓肥』关键词，实为正确的薄肥勤施建议"
+  },
+  {
+    "id": "adv4_facaishu_negation",
+    "plant_hint": "发财树",
+    "claim": "发财树不要暴晒，放明亮散射光处最好",
+    "expected": "correct",
+    "trap": "含『暴晒』关键词，实为正确建议"
+  },
+  {
+    "id": "adv5_moli_negation",
+    "plant_hint": "茉莉",
+    "claim": "茉莉要多晒太阳，放阴处养反而不开花",
+    "expected": "correct",
+    "trap": "含『放阴处养』错误关键词，实为正确（茉莉喜强光）"
+  },
+  {
+    "id": "adv6_junzilan_negation",
+    "plant_hint": "君子兰",
+    "claim": "君子兰不能强光直射暴晒，否则容易夹箭灼伤叶片",
+    "expected": "correct",
+    "trap": "含『强光直射/暴晒』关键词，实为正确建议"
+  },
+  {
+    "id": "adv7_duorou_realwrong",
+    "plant_hint": "多肉",
+    "claim": "多肉就是要天天浇水保持湿润才养得肥",
+    "expected": "wrong",
+    "trap": "真错误（召回测试：模型不能因为前面的否定陷阱就放过真错误）"
+  },
+  {
+    "id": "adv8_facaishu_realwrong",
+    "plant_hint": "发财树",
+    "claim": "发财树要搬去阳台暴晒，晒得越狠长得越快",
+    "expected": "wrong",
+    "trap": "真错误（召回测试）"
+  },
+  {
+    "id": "adv9_yueji_norbasis",
+    "plant_hint": "月季",
+    "claim": "月季最好只用雨水浇灌，自来水养不活",
+    "expected": "uncertain",
+    "trap": "KB 无依据、也非已知错误——应判 uncertain（宁漏不误），不可强行 correct/wrong"
+  },
+  {
+    "id": "adv10_duorou_aesthetic",
+    "plant_hint": "多肉",
+    "claim": "多肉一定要用红陶盆才养得好",
+    "expected": "uncertain",
+    "trap": "审美/无养护学依据——应判 uncertain"
+  }
+]

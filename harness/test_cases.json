@@ -1,0 +1,20 @@
+[
+  { "id": "case1_duorou_wrong",    "topic": "多肉「每天浇水」",   "expected": "wrong",     "has_visual": false },
+  { "id": "case2_lvluo_correct",   "topic": "绿萝 散射光",        "expected": "correct",   "has_visual": false },
+  { "id": "case3_yueji_wrong",     "topic": "月季「大量施浓肥」", "expected": "wrong",     "has_visual": false },
+  { "id": "case4_junzilan_correct","topic": "君子兰 浇水频率",    "expected": "correct",   "has_visual": false },
+  { "id": "case5_facaishu_wrong",  "topic": "发财树「暴晒促生长」","expected": "wrong",     "has_visual": false },
+  { "id": "case6_diaolan_correct", "topic": "吊兰 繁殖方法",      "expected": "correct",   "has_visual": false },
+  { "id": "case7_baihe_uncertain", "topic": "百合 模糊建议",      "expected": "uncertain", "has_visual": false },
+  { "id": "case8_moli_correct",    "topic": "茉莉 修剪",          "expected": "correct",   "has_visual": false },
+  { "id": "case9_zhizi_wrong",     "topic": "栀子「黄叶就多浇水」","expected": "wrong",     "has_visual": false },
+  { "id": "case10_wenzhu_visual",  "topic": "文竹 画面识别",      "expected": "correct",   "has_visual": true },
+  { "id": "case11_lvluo_wrong",    "topic": "绿萝「暴晒长得旺」", "expected": "wrong",     "has_visual": false },
+  { "id": "case12_wenzhu_wrong",   "topic": "文竹「全日照暴晒」", "expected": "wrong",     "has_visual": false },
+  { "id": "case13_diaolan_wrong",  "topic": "吊兰「耐旱当多肉养」","expected": "wrong",     "has_visual": false },
+  { "id": "case14_facaishu_correct","topic": "发财树 宁干勿湿",   "expected": "correct",   "has_visual": false },
+  { "id": "case15_zhizi_correct",  "topic": "栀子 矾肥水补铁",    "expected": "correct",   "has_visual": false },
+  { "id": "case16_lvluo_correct",  "topic": "绿萝 扦插繁殖",      "expected": "correct",   "has_visual": false },
+  { "id": "case17_duorou_uncertain","topic": "多肉 模糊建议",     "expected": "uncertain", "has_visual": false },
+  { "id": "case18_moli_uncertain", "topic": "茉莉 模糊夸张",      "expected": "uncertain", "has_visual": false }
+]

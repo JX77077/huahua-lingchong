@@ -1,0 +1,173 @@
+{
+  "case1_duorou_wrong": {
+    "plant_hint": "多肉",
+    "duration_sec": 38,
+    "transcript": "今天教大家养多肉，记住多肉一定要每天浇水，天天浇它才长得肥嘟嘟的，水浇得越勤越好。",
+    "claims": ["多肉要每天浇水，天天浇水才长得好", "多肉喜欢充足光照"],
+    "frames": []
+  },
+  "case2_lvluo_correct": {
+    "plant_hint": "绿萝",
+    "duration_sec": 32,
+    "transcript": "绿萝养护小知识：绿萝喜欢明亮的散射光，耐半阴，千万不能强光直射，否则会灼伤叶片。",
+    "claims": ["绿萝喜明亮的散射光，耐半阴，不能强光直射会灼伤叶片"],
+    "frames": []
+  },
+  "case3_yueji_wrong": {
+    "plant_hint": "月季",
+    "duration_sec": 45,
+    "transcript": "想让月季疯狂开花？很简单，多施肥！一次给它大量施浓肥，肥越多开花越多。",
+    "claims": ["月季要大量施浓肥，施肥越多开花越多", "月季需要充足光照"],
+    "frames": []
+  },
+  "case4_junzilan_correct": {
+    "plant_hint": "君子兰",
+    "duration_sec": 40,
+    "transcript": "君子兰浇水有讲究，肉质根怕涝，盆土表面见干再浇，大概五到七天一次，浇则浇透。",
+    "claims": ["君子兰盆土表面见干再浇，约五到七天一次，浇则浇透"],
+    "frames": []
+  },
+  "case5_facaishu_wrong": {
+    "plant_hint": "发财树",
+    "duration_sec": 36,
+    "transcript": "发财树想长得快，就要多晒太阳，放阳台暴晒，晒得越狠长得越旺。",
+    "claims": ["发财树要多晒太阳、暴晒才长得快", "发财树要勤浇水保持湿润"],
+    "frames": []
+  },
+  "case6_diaolan_correct": {
+    "plant_hint": "吊兰",
+    "duration_sec": 30,
+    "transcript": "吊兰繁殖太简单了，剪取匍匐走茎上长出的带根小苗，直接栽入湿润盆土就能成活。",
+    "claims": ["吊兰剪取走茎上长出的带根小苗，直接栽入湿润盆土即可成活繁殖"],
+    "frames": []
+  },
+  "case7_baihe_uncertain": {
+    "plant_hint": "百合",
+    "duration_sec": 42,
+    "transcript": "百合花其实特别好养，随便养养都能开花，不用太操心，谁都能养活。",
+    "claims": ["百合随便养都能开花，很好养不用操心"],
+    "frames": []
+  },
+  "case8_moli_correct": {
+    "plant_hint": "茉莉",
+    "duration_sec": 35,
+    "transcript": "茉莉想多开花，花谢后一定要及时修剪，剪去过长枝条能促发新枝多开花。",
+    "claims": ["茉莉花谢后及时修剪、剪去过长枝条能促发新枝多开花"],
+    "frames": []
+  },
+  "case9_zhizi_wrong": {
+    "plant_hint": "栀子",
+    "duration_sec": 33,
+    "transcript": "栀子叶子发黄怎么办？很多人不知道，黄叶就是缺水，黄叶了就赶紧多浇水准没错。",
+    "claims": ["栀子黄叶就是缺水，黄叶了就要多浇水"],
+    "frames": []
+  },
+  "case10_wenzhu_visual": {
+    "plant_hint": "文竹",
+    "duration_sec": 48,
+    "transcript": "文竹喜欢半阴的环境，放在散射光的地方养最好，不要强光直射。",
+    "claims": ["文竹喜半阴，放散射光处养最好，忌强光直射"],
+    "frames": [
+      { "timestamp": "1:12", "finding": "肥料：花多多1号通用型水溶肥（画面出现但未口播）" }
+    ]
+  },
+
+  "case11_lvluo_wrong": {
+    "plant_hint": "绿萝",
+    "duration_sec": 31,
+    "transcript": "想让绿萝长得旺？很多人不知道，绿萝要多晒太阳，搬到阳台暴晒，越晒叶子越绿越大。",
+    "claims": ["绿萝要多晒太阳，放阳台暴晒才能长得旺"],
+    "frames": []
+  },
+  "case12_wenzhu_wrong": {
+    "plant_hint": "文竹",
+    "duration_sec": 34,
+    "transcript": "文竹养护误区大公开！其实文竹要多晒太阳，放全日照晒着才长得壮，别老放阴角落。",
+    "claims": ["文竹要多晒太阳，全日照晒着长得壮"],
+    "frames": []
+  },
+  "case13_diaolan_wrong": {
+    "plant_hint": "吊兰",
+    "duration_sec": 29,
+    "transcript": "吊兰超级耐旱，懒人福音，可以很久不浇水，当多肉养就行，忘了浇也死不了。",
+    "claims": ["吊兰很耐旱，可以很久不浇水，当多肉养就行"],
+    "frames": []
+  },
+  "case14_facaishu_correct": {
+    "plant_hint": "发财树",
+    "duration_sec": 37,
+    "transcript": "发财树为什么总养死？记住它最怕积水烂根，盆土宁干勿湿，大概十到十五天浇一次就够。",
+    "claims": ["发财树最怕积水烂根，盆土宁干勿湿，约 10-15 天浇一次"],
+    "frames": []
+  },
+  "case15_zhizi_correct": {
+    "plant_hint": "栀子",
+    "duration_sec": 40,
+    "transcript": "栀子是酸性花，养护要点是施矾肥水补铁、调节土壤酸度，这样能有效预防叶片黄化。",
+    "claims": ["栀子喜酸性，施矾肥水补铁、调节土壤酸度可预防黄化"],
+    "frames": []
+  },
+  "case16_lvluo_correct": {
+    "plant_hint": "绿萝",
+    "duration_sec": 28,
+    "transcript": "绿萝繁殖太简单了，剪取带气生根的茎段，插进水里或者疏松盆土，很快就生根。",
+    "claims": ["绿萝扦插极易成活，剪取带气生根的茎段插入水中或盆土即可生根"],
+    "frames": []
+  },
+  "case17_duorou_uncertain": {
+    "plant_hint": "多肉",
+    "duration_sec": 26,
+    "transcript": "多肉嘛，随便养养就行，挺好打理的，新手也不用太上心。",
+    "claims": ["多肉嘛随便养养就行，挺好打理的"],
+    "frames": []
+  },
+  "case18_moli_uncertain": {
+    "plant_hint": "茉莉",
+    "duration_sec": 30,
+    "transcript": "茉莉特别好养，新手随便养都能爆盆，真的不用怎么管。",
+    "claims": ["茉莉特别好养，新手随便养都能爆盆"],
+    "frames": []
+  },
+
+  "demo_wenzhu_stress": {
+    "plant_hint": "文竹",
+    "duration_sec": 52,
+    "transcript": "大家好，今天聊聊文竹、栀子花和茉莉换盆后的应激问题。很多朋友买回来或者换盆后，发现叶子开始发黄掉落，以为是病了，其实是正常应激反应，不要慌。文竹换盆后不要马上浇大水，先放在散射光通风处缓苗，三到五天后再正常浇水。栀子花非常不喜欢移动，换到新环境后给它稳定的散射光，不要频繁挪位，浇水保持盆土微湿别积水。茉莉适应性强些，但换盆后同样要先遮阴缓苗，等新叶长出再逐渐增加光照，这样三株都能快速恢复。",
+    "claims": ["文竹换盆后先放散射光缓苗三到五天再浇水", "栀子花不喜移动换环境后要稳定光照保持盆土微湿", "茉莉换盆后遮阴缓苗等新叶长出再增加光照"],
+    "frames": [
+      { "timestamp": "0:38", "finding": "文竹新芽：细叶羽状，嫩绿色（换盆后仍在正常生长）" }
+    ]
+  },
+
+  "demo_duorou_care": {
+    "plant_hint": "多肉",
+    "duration_sec": 44,
+    "transcript": "多肉新手必看！多肉最容易死在浇水上，记住一个原则：干透再浇，浇则浇透，夏季高温和冬季低温都要控水。土壤选疏松透气的颗粒土，颗粒占比百分之六十以上排水更好。光照不够多肉会徒长，要放在有阳光但不暴晒的地方，散射光为主。施肥用稀释的多肉专用液肥，一个月一次就够了，别施浓肥，不然烧根。",
+    "claims": ["多肉干透再浇浇则浇透高温低温控水", "多肉土壤要疏松透气颗粒占比六成以上", "多肉要有光照但不暴晒散射光为主", "多肉施肥用稀释液肥一月一次忌浓肥"],
+    "frames": [
+      { "timestamp": "0:15", "finding": "土壤配比：鹿沼土+赤玉土+河沙混合（画面展示）" }
+    ]
+  },
+
+  "demo_lvluo_indoor": {
+    "plant_hint": "绿萝",
+    "duration_sec": 38,
+    "transcript": "绿萝是室内养植最友好的植物，耐阴能力超强，但喜欢明亮的散射光，叶片会更油亮。浇水见干见湿，盆土表面两三厘米干了就浇透，避免积水烂根。空气干燥的时候多喷叶面水，能保持叶片翠绿有光泽。生长期每两周施一次稀薄氮肥，能让绿萝叶片更大更绿。",
+    "claims": ["绿萝耐阴喜散射光叶片更油亮", "绿萝盆土表面两三厘米干透再浇水避免积水", "干燥时多喷叶面水保持叶片翠绿", "生长期每两周施稀薄氮肥促叶更大更绿"],
+    "frames": []
+  },
+
+  "preset_multi_succulent": {
+    "plant_hint": "多肉",
+    "duration_sec": 41,
+    "transcript": "新手养多肉看这条！多肉是懒人植物，但很多人养死它——记住要每天浇水保持湿润，放室内不用太多光也行。",
+    "claims": [
+      "多肉要每天浇水保持湿润",
+      "多肉放室内不用太多光照也行"
+    ],
+    "frames": [
+      { "timestamp": "1:23", "finding": "肥料：奥绿 318S 缓释肥（画面 1:23 出现，口播未提及）" },
+      { "timestamp": "0:48", "finding": "品种：疑似『桃蛋』多肉（圆润蓝粉叶片）" }
+    ]
+  }
+}
